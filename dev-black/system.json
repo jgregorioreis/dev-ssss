@@ -1,0 +1,92 @@
+{
+  "id": "bh2e",
+  "title": "The Black Hack 2e",
+  "description": "System support for second edition of The Black Hack RPG.",
+  "authors": [
+        {
+            "name": "Peter Wood",
+            "url": "https://ko-fi.com/peterwood",
+            "ko-fi": "peterwood"
+        }
+    ],
+  "authors": [],
+  "flags": {},
+  "version": "0.7.0",
+  "compatibility": {
+    "minimum": 12,
+    "verified": "10.331"
+  },
+  "scripts": [],
+  "esmodules": [
+    "bh2e.js"
+  ],
+  "styles": [
+    "bh2e.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    },
+    {
+      "lang": "es",
+      "name": "Spanish",
+      "path": "languages/es.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "arcane-spells",
+      "label": "Arcane Spells",
+      "path": "./packs/arcane-spells.db",
+      "type": "Item",
+      "system": "bh2e"
+    },
+    {
+      "name": "armour",
+      "label": "Armour",
+      "path": "./packs/armour.db",
+      "type": "Item",
+      "system": "bh2e"
+    },
+    {
+      "name": "classes",
+      "label": "Classes",
+      "path": "./packs/classes.db",
+      "type": "Actor",
+      "system": "bh2e"
+    },
+    {
+      "name": "creatures",
+      "label": "Creatures",
+      "path": "./packs/creatures.db",
+      "type": "Actor",
+      "system": "bh2e"
+    },
+    {
+      "name": "divine-spells",
+      "label": "Divine Spells",
+      "path": "./packs/divine-spells.db",
+      "type": "Item",
+      "system": "bh2e"
+    },
+    {
+      "name": "equipment",
+      "label": "Equipment",
+      "path": "./packs/equipment.db",
+      "type": "Item",
+      "system": "bh2e"
+    }
+  ],
+  "url": "https://github.com/free-beer/bh2e",
+  "system": [],
+  "relationships": {
+    "systems": [],
+    "requires": []
+  },
+  "socket": false,
+  "manifest": "https://raw.githubusercontent.com/free-beer/bh2e/master/system.json",
+  "download": "https://github.com/free-beer/bh2e/archive/refs/tags/v0.7.0.zip",
+  "protected": false
+}
